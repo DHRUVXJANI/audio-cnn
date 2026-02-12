@@ -38,10 +38,7 @@ An end-to-end audio classification system using Convolutional Neural Networks (C
 <img width="1919" height="1079" alt="Screenshot 2025-12-23 221746" src="https://github.com/user-attachments/assets/62f3e516-c55a-4283-ad97-2c260c6505a8" />
 
 ### Feature Map Visualization
-![Feature Maps](./screenshots/feature-maps.png)
-<img width="1920" height="1080" alt="Screenshot 2025-12-24 155946" src="https://github.com/user-attachments/assets/bee9cc1d-1ed5-4f09-8ea7-0c059b87f3a9" />
-
-
+<img width="1920" height="1080" alt="Screenshot 2025-12-24 160218" src="https://github.com/user-attachments/assets/24b0c2d7-d464-4bc0-af6b-6da68dd81347" />
 
 ---
 
